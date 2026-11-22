@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  guardian-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8003:8003"
+    environment:
+      - PORT=8003
+    restart: always
+
+  guardian-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3008:80"
+    depends_on:
+      - guardian-backend
+    restart: always

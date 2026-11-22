@@ -1,0 +1,9 @@
+endpoint_id,service_name,method,url_path,region,status_code,latency_p50_ms,latency_p95_ms,latency_p99_ms,uptime_pct_30d,ssl_days_remaining,health_status,last_incident_detail
+EP-101,Core Auth Service,POST,/api/v2/oauth/token,us-east-1,200,42,118,290,99.98,82,OPERATIONAL,None
+EP-102,Payment Gateway Webhook,POST,/api/v1/payments/charge,us-west-2,200,88,245,610,99.95,45,OPERATIONAL,None
+EP-103,Catalog Search API,GET,/api/v3/products/search,eu-west-1,200,28,84,165,99.99,120,OPERATIONAL,None
+EP-104,Customer Data Ingestion,POST,/api/v1/telemetry/events,ap-southeast-1,504,420,1850,3400,98.42,14,DEGRADED_OUTAGE,Upstream Gateway Timeout in AP region; Redis buffer saturation
+EP-105,Notification Dispatcher,POST,/api/v1/notify/sms,us-east-1,200,65,190,480,99.91,68,OPERATIONAL,None
+EP-106,Document OCR Parser,POST,/api/v1/documents/extract,us-east-2,429,310,1420,2900,97.80,9,DEGRADED_OUTAGE,Upstream Rate Limit Exceeded; 429 Throttle Backpressure
+EP-107,Order Checkout Service,POST,/api/v2/checkout/complete,eu-central-1,200,95,210,540,99.96,180,OPERATIONAL,None
+EP-108,Billing Invoicing Engine,GET,/api/v1/invoices/export,us-west-1,200,140,380,720,99.92,94,OPERATIONAL,None
